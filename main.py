@@ -28,3 +28,18 @@ while y >=0:
     x+=0.01
     y = x * tan(a) - g*x**2/(2*v**2*cos(a)**2)
 print("снаряд уйдет под звемлю при х=", round(x, 2))
+
+# ---------2 задание--------
+print("введите длины А и В:")
+while True:
+    try:
+        A = float(input())
+        B = float(input())
+        if A > B >0:
+            break
+        print("надо А>В>0, повторите ввод:")
+    except:
+        print("ошибка, нужно число, повторите ввод:")
+while A>=B:
+    A -=B
+print("незанятая частьЖ", round(A, 4))
