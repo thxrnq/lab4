@@ -43,3 +43,25 @@ while True:
 while A>=B:
     A -=B
 print("незанятая частьЖ", round(A, 4))
+
+#-----3 задание-------
+print("Введите X0, X1, dX:")
+while True:
+    try:
+        x0 = float(input())
+        x1 = float(input())
+        dx = float(input())
+        if x0<x1 and dx>0:
+            break
+        print("надо Х0<X1 и dX > 0, повторите ввод:")
+    except:
+        print("ошибка, нужно число, повторите ввод:")
+for i in range(int((x1-x0)/dx + 0.000001)+ 1):
+    x= x0 + i * dx
+    if x<0:
+        z=x**2
+    elif 0<x<=1:
+        z=sin(x)
+    else:
+        z=cos(x)
+    print(round(x, 3), round(z, 4))
