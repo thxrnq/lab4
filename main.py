@@ -1,5 +1,6 @@
 from math import *
 # -----задание 1------
+print("введите угол а в градусах")
 while True:
     try:
         a=float(input())
@@ -8,7 +9,6 @@ while True:
         print("угол должен быть от 0 и до 90. повторите ваод:")
     except:
         print("ошибка, нужно число, повторите ввод:")
-
 print("введтте скорость v0 в км/ч:")
 while True:
     try:
